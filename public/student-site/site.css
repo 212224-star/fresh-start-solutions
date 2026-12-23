@@ -50,3 +50,27 @@
 .sources a{color:var(--primary);text-decoration:underline;text-underline-offset:3px;word-break:break-all}
 .sources-note{font-size:11px;color:var(--muted-foreground);margin:14px 0 0}
 @media(max-width:760px){.stat-cards{grid-template-columns:1fr}.stat-value{font-size:34px}.loss-item{grid-template-columns:1fr;gap:12px;padding:16px}.gap-panel{padding:26px 20px}.gap-panel h3{font-size:19px}.data-block{margin-top:38px}.data-block-head h3{font-size:18px}}
+
+/* 生菜肥皂實作成品 */
+.soap-project{background:var(--accent-soft)}
+.soap-showcase{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.soap-result{margin:0;background:var(--background);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.soap-result img{display:block;width:100%;height:500px;object-fit:contain;background:var(--muted)}
+.soap-result figcaption{padding:14px 20px;font-size:13px;color:var(--muted-foreground)}
+.soap-kicker{font-size:12px;letter-spacing:1px;color:var(--primary);font-weight:600}
+.soap-story h3{font-size:36px;margin:12px 0 18px;line-height:1.4}
+.soap-story>p{font-size:15px;color:var(--muted-foreground);line-height:2}
+.soap-tags{display:flex;flex-wrap:wrap;gap:8px;margin:23px 0}
+.soap-tags span{background:var(--background);border:1px solid var(--border);border-radius:4px;padding:5px 10px;font-size:11px;color:var(--primary)}
+.soap-reflection{border-left:3px solid var(--primary);padding:4px 0 4px 18px;margin:28px 0}
+.soap-reflection strong{font-size:14px}.soap-reflection p{font-size:13px;color:var(--muted-foreground);margin:6px 0 0}
+.soap-story .text-link{color:var(--primary);font-weight:600}
+.soap-process{margin-top:56px;scroll-margin-top:100px}.soap-process>h3{font-size:23px;margin:0 0 10px}
+.soap-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.soap-step{margin:0;border:1px solid var(--border);border-radius:6px;overflow:hidden;background:var(--background)}
+.soap-step img{display:block;width:100%;height:300px;object-fit:contain;background:var(--muted)}
+.soap-step figcaption{padding:18px 20px}.soap-step small{font-size:11px;letter-spacing:1px;color:var(--primary);font-weight:600}
+.soap-step h4{font-size:16px;margin:5px 0}.soap-step p{font-size:12px;color:var(--muted-foreground);margin:0}
+@media(min-width:761px){.nav{gap:16px}.nav .nav-cta{padding:9px 12px;gap:7px}.brand{flex-shrink:0}}
+@media(min-width:761px) and (max-width:1150px){.site-header{height:auto;min-height:84px}.header-inner{flex-wrap:wrap;justify-content:center;padding:12px 0}.nav{flex-wrap:wrap;justify-content:center}html{scroll-padding-top:150px}}
+@media(max-width:760px){.soap-showcase{grid-template-columns:1fr;gap:28px}.soap-result img{height:390px}.soap-story h3{font-size:29px}.soap-story>p{font-size:14px}.soap-process-grid{grid-template-columns:1fr;gap:18px}.soap-step img{height:330px}.soap-process{margin-top:38px}.soap-process>h3{font-size:21px}}
